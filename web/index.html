@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="INTERFACE 2026 – festival hudby, digitálního umění a kreativních technologií.">
   <title>INTERFACE 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,400&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -48,7 +51,53 @@
     </section>
 
     <section id="sceny" class="section stages"><div class="section-heading"><div><p class="eyebrow">02 / Scény</p><h2>Tři prostory. Jedna frekvence.</h2></div></div><div id="stage-list" class="stage-grid"></div></section>
-    <section id="info" class="section info"><p class="eyebrow">03 / Praktické informace</p><div class="info-grid"><div><h2>Výstaviště<br>Holešovice</h2><p>Výstaviště 67, Praha 7. Vstup do areálu od 14:00, noční program do 01:00.</p></div><div><h3>Doprava</h3><p>Tram: Výstaviště Praha<br>Metro C: Nádraží Holešovice</p><h3>Bezpečí & přístupnost</h3><p>Bezbariérový přístup, Safe Space a zdravotní služba jsou v areálu po celou dobu festivalu.</p></div><div><h3>Vstupenky</h3><p>Festival Pass · Víkend · Jednodenní · Studentské vstupné</p><a class="button primary" href="#program"><span aria-hidden="true">→</span> Vybrat program</a></div></div></section>
+    <section id="info" class="section info">
+      <p class="eyebrow">03 / Praktické informace</p>
+      <div class="info-grid">
+        <div>
+          <h2>Výstaviště<br>Holešovice</h2>
+          <p>Výstaviště 67, Praha 7. Vstup do areálu od 14:00, noční program do 01:00.</p>
+          <p>Venkovní světelné trasy v parku jsou označené na mapě u pokladen a v programu pod položkami <em>Park Walk</em> / instalací.</p>
+        </div>
+        <div>
+          <h3>Doprava</h3>
+          <p>Tram: Výstaviště Praha<br>Metro C: Nádraží Holešovice<br>Pěší spojení mezi pavilony B, D a Novou Spirálou je vyznačené v areálu.</p>
+          <h3>Bezpečí & přístupnost</h3>
+          <p>Bezbariérový přístup, Safe Space a zdravotní služba jsou v areálu po celou dobu festivalu.</p>
+        </div>
+        <div>
+          <h3>Vstupenky</h3>
+          <p>Festival Pass · Víkend · Jednodenní · Studentské vstupné</p>
+          <div class="info-actions">
+            <a class="button primary" href="https://interfacefest.cz/vstupenky" rel="noopener noreferrer"><span aria-hidden="true">→</span> Koupit vstupenku</a>
+            <a class="button secondary" href="#program"><span aria-hidden="true">◷</span> Prozkoumat program</a>
+          </div>
+        </div>
+      </div>
+      <div class="faq" aria-labelledby="faq-heading">
+        <h3 id="faq-heading">FAQ</h3>
+        <details>
+          <summary>Můžu na festival s velkým batohem nebo vlastním hardwarem?</summary>
+          <p>Ano, s rozumnými rozměry. Workshopy modulární syntézy a kódování doporučují vlastní sluchátka; nástroje v laboratoři jsou sdílené podle kapacity uvedené u každé položky v programu.</p>
+        </details>
+        <details>
+          <summary>Jak fungují workshopy s registrací?</summary>
+          <p>V programu zvolte typ <strong>Workshop</strong>, otevřete detail položky a odešlete rezervaci jménem a e-mailem. Počet volných míst se zobrazí u akce; po potvrzení se workshop objeví i v <strong>Mém programu</strong>.</p>
+        </details>
+        <details>
+          <summary>Kde najdu venkovní světelné instalace v parku?</summary>
+          <p>Vyhledejte v programu výraz <em>park</em> nebo položku Signal Creative Lab, případně otevřete sekci <a href="#sceny">Scény</a> a přejděte na program scény Nová Spirála u laserových performancí.</p>
+        </details>
+        <details>
+          <summary>Platí se v areálu hotově?</summary>
+          <p>Gastro a bary jsou bezhotovostní; vstupenky a akreditace se kupují předem online nebo u pokladen ve vybraných termínech uvedených u vstupenkových pasů.</p>
+        </details>
+        <details>
+          <summary>Jak si uložím vlastní festivalový program?</summary>
+          <p>U libovolné položky zvolte <strong>Uložit</strong> nebo přidejte vystoupení z detailu. Výběr se uchová v prohlížeči — otevřete <strong>Můj program</strong> v hlavičce nebo mobilním menu.</p>
+        </details>
+      </div>
+    </section>
   </main>
 
   <dialog id="detail-dialog" class="dialog"><button class="close" type="button" data-close-dialog aria-label="Zavřít">×</button><div id="dialog-content"></div></dialog>

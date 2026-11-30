@@ -113,8 +113,18 @@ INTERFACE 2026 (Web)
 
 ### Vztahy mezi hlavními částmi webu
 * **Program <-> Účinkující:** Každá položka programu odkazuje na profil interpreta. V profilu interpreta jsou vypsány všechny jeho festivalové sloty.
-* **Program <-> Scény:** Kliknutím na název scény v programu se uživatel přenese na popis a polohu daného pódia.
-* **Účinkující <-> Přehrávač:** Z profilu i z programu lze okamžitě spustit audio náhled interpreta.
+* **Program <-> Scény:** Z karty scény lze skočit na program daného pódia; popisy scén jsou v sekci Scény.
+* **Účinkující <-> Přehrávač:** Z profilu interpreta lze spustit zvukový náhled (Web Audio náhled podle kategorie).
+
+### Účel hlavních částí webu
+| Část | Účel |
+| :--- | :--- |
+| **Úvod** | Rychlé představení festivalu, termín, místo a výzva k prozkoumání programu a line-upu. |
+| **Program** | Orientace v harmonogramu; filtrování, vyhledávání, detail akcí a rezervace workshopů. |
+| **Line-up** | Objevování 60 účinkujících, filtrace podle kategorie a profily s vystoupeními. |
+| **Scény** | Popis prostor a přechod na program vybrané scény. |
+| **Praktické info + FAQ** | Doprava, vstupenky, bezpečí a odpovědi na časté dotazy návštěvníků. |
+| **Můj program** | Osobní výběr vystoupení uložený v prohlížeči bez nutnosti registrace. |
 
 ---
 
@@ -127,8 +137,8 @@ INTERFACE 2026 (Web)
 * **Průběh a očekávaný výsledek:**
   1. Otevře web a v menu klikne na **Program**.
   2. Zvolí záložku **Den 1 (Pátek)** a zapne filtr scény **Sound & Live Stage**.
-  3. U vystoupení od 20:00 klikne na ikonu *Přehrát ukázku* – ve spodní části webu se spustí audio náhled tracku.
-  4. Hudba se jí líbí, klikne na detail interpreta, kde si přečte bio a zhlédne ukázku živé pódiové show.
+  3. U vybraného vystoupení otevře **Detail** a přejde na profil interpreta.
+  4. V profilu spustí **Poslechnout náhled** (syntetický Web Audio náhled), přečte bio a projde další festivalové sloty.
   5. Viktorii to navnadí na návštěvu festivalu.
 
 ---
@@ -138,11 +148,11 @@ INTERFACE 2026 (Web)
 * **Cíl:** Najít v programu praktický workshop zaměřený na stavbu a patchování modulárních syntezátorů, zjistit požadavky na vybavení a rezervovat si místo.
 * **Výchozí situace:** Ondřej navštěvuje web přes odkaz ve facebookové komunitě hudebních tvůrců z mobilního telefonu.
 * **Průběh a očekávaný výsledek:**
-  1. V menu otevře **Program** a zapne rychlý filtr *Workshopy & Laby*.
-  2. Zobrazí se mu sobotní odpolední blok *Modular Synth Patching & Sound Design* na scéně **Creative Code & Modular Lab**.
-  3. Rozklikne detail workshopu, kde vidí, co si vzít s sebou (vlastní sluchátka), kdo workshop vede (Roman Bartoš) a stav kapacity (např. *Zbývá 6 volných míst z 25*).
+  1. V menu otevře **Program**, ve filtru **Typ** zvolí *Workshop* (nebo ve vyhledávání zadá *modulární*).
+  2. Zobrazí se mu páteční blok *Workshop: Základy zapojování analogových modulárních syntezátorů* (15:00–16:45) na scéně **Creative Code & Modular Lab**.
+  3. Rozklikne detail workshopu, kde vidí, co si vzít s sebou (vlastní sluchátka), že workshop vede Roman Bartoš a stav kapacity (např. *Zbývá 6 volných míst z 25*).
   4. Klikne na tlačítko *Rezervovat místo*, vyplní jméno a e-mail.
-  5. Zobrazí se potvrzovací hláška s číslem rezervace.
+  5. Zobrazí se potvrzovací hláška; workshop se uloží také do **Mého programu**.
 
 ---
 
@@ -151,8 +161,8 @@ INTERFACE 2026 (Web)
 * **Cíl:** Zjistit, kde se v parku Výstaviště nachází laserová instalace, o které mluví přátelé, a kudy projít od Křižíkovy fontány k Nové Spirále.
 * **Výchozí situace:** Filip je v sobotu ve 22:30 na festivalu, stojí v areálu a drží v ruce chytrý telefon.
 * **Průběh a očekávaný výsledek:**
-  1. Otevře festivalový web, kde je na hlavní stránce aktivní widget *„Právě probíhá na scénách“*.
-  2. Klepne na záložku **Scény**.
-  3. Zvolí vrstvu *Světelné instalace & Park* a klikne na ikonu *Laser Tunnel Nová Spirála*.
-  4. Zobrazí se krátká karta s popisem instalace, jménem autora a popis jak se na scénu dostat.
-  5. Filip snadno najde cestu a pokračuje za zážitkem.
+  1. Otevře festivalový web na mobilu a přejde do **Programu**.
+  2. Ve vyhledávání zadá *park* nebo *laser* a najde položku např. *Procházka světelným parkem Výstaviště* či laserovou performance u Nové Spirály.
+  3. Alternativně otevře sekci **Scény**, přečte popis *Audiovisual & Light Dome* a tlačítkem *Program scény* zobrazí aktuální večerní program v tomto prostoru.
+  4. Z detailu programové položky si přečte anotaci instalace a čas; případně si akci uloží do **Mého programu**.
+  5. Filip podle popisu v programu a praktických informací (trasa mezi pavilony) najde cestu k instalaci.

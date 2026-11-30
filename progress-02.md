@@ -21,7 +21,7 @@
 
 ## 3. Ověřování návrhu
 
-Prototyp byl ověřován ručním průchodem dvou klíčových scénářů z `project-specification.md`.
+Prototyp byl ověřován ručním průchodem dvou klíčových scénářů z `project-specification.md`; třetí scénář (Filip) je popsán ve specifikaci sjednocené s vyhledáváním v programu a sekcí Scény.
 
 1. **Viktorie — páteční hudební večer:** V části Program zvolí **Pá 11/09** a **Sound & Live Stage**, otevře detail některého vystoupení, přejde na profil interpreta a spustí zvukový náhled. Zvolenou položku přidá do „Mého programu“. Filtry, detail, náhled i uložení musí bez chyby reagovat.
 2. **Ondřej — workshop modulární syntézy:** Vyhledá výraz **modulární** nebo nastaví typ **Workshop**, otevře položku „Základy zapojování analogových modulárních syntezátorů“, vyplní jméno a e-mail a odešle rezervaci. Ověřuje se potvrzení, snížení volné kapacity a uložení položky do Mého programu.

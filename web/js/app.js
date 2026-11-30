@@ -57,7 +57,8 @@
     const query = lineupState.search.toLocaleLowerCase('cs');
     $('#lineup-filter-reset').hidden = lineupState.category === 'all' && !lineupState.search;
     const people = data.performers.filter(person => (lineupState.category === 'all' || person.category === lineupState.category) && (!query || [person.name, person.role, person.country, person.category].join(' ').toLocaleLowerCase('cs').includes(query)));
-    $('#performer-list').innerHTML = people.map((person, index) => `<article class="performer"><span class="number">${String(index + 1).padStart(2,'0')} · ${escape(person.category)}</span><div><h3>${escape(person.name)}</h3><p>${escape(person.role)} · ${escape(person.country)}</p></div><button class="mini-button profile" type="button" data-detail-person="${person.id}"><span aria-hidden="true">↗</span> Profil a vystoupení</button></article>`).join('') || '<p>Účinkující nebyl nalezen.</p>';
+    const kindOf = category => ({ 'Hudba & Live Acts': 'music', 'Audiovizuální umění': 'av', 'Kreativní kód & Algorave': 'code', 'Zvukový hardware & Syntéza': 'hardware' }[category] || 'music');
+    $('#performer-list').innerHTML = people.map((person, index) => `<article class="performer performer--${kindOf(person.category)}"><span class="number">${String(index + 1).padStart(2,'0')} · ${escape(person.category)}</span><div><h3>${escape(person.name)}</h3><p>${escape(person.role)} · ${escape(person.country)}</p></div><button class="mini-button profile" type="button" data-detail-person="${person.id}"><span aria-hidden="true">↗</span> Profil a vystoupení</button></article>`).join('') || '<p>Účinkující nebyl nalezen.</p>';
   }
   function renderStages() {
     if (!$('#stage-list')) return;
