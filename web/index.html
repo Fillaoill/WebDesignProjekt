@@ -67,14 +67,16 @@
         </div>
         <div>
           <h3>Vstupenky</h3>
-          <p>Festival Pass · Víkend · Jednodenní · Studentské vstupné</p>
           <div class="info-actions">
-            <a class="button primary" href="https://interfacefest.cz/vstupenky" rel="noopener noreferrer"><span aria-hidden="true">→</span> Koupit vstupenku</a>
+            <details class="ticket-types">
+              <summary class="button primary">Typy vstupenek</summary>
+              <ul><li>Festival Pass</li><li>Víkend</li><li>Jednodenní</li><li>Studentské vstupné</li></ul>
+            </details>
             <a class="button secondary" href="#program"><span aria-hidden="true">◷</span> Prozkoumat program</a>
           </div>
         </div>
       </div>
-      <div class="faq" aria-labelledby="faq-heading">
+      <section class="faq" aria-labelledby="faq-heading">
         <h3 id="faq-heading">FAQ</h3>
         <details>
           <summary>Můžu na festival s velkým batohem nebo vlastním hardwarem?</summary>
@@ -96,12 +98,12 @@
           <summary>Jak si uložím vlastní festivalový program?</summary>
           <p>U libovolné položky zvolte <strong>Uložit</strong> nebo přidejte vystoupení z detailu. Výběr se uchová v prohlížeči — otevřete <strong>Můj program</strong> v hlavičce nebo mobilním menu.</p>
         </details>
-      </div>
+      </section>
     </section>
   </main>
 
-  <dialog id="detail-dialog" class="dialog"><button class="close" type="button" data-close-dialog aria-label="Zavřít">×</button><div id="dialog-content"></div></dialog>
-  <dialog id="saved-dialog" class="dialog"><button class="close" type="button" data-close-saved aria-label="Zavřít">×</button><div id="saved-content"></div></dialog>
+  <dialog id="detail-dialog" class="dialog" aria-labelledby="detail-title"><button class="close" type="button" data-close-dialog aria-label="Zavřít">×</button><p class="eyebrow" id="detail-eyebrow"></p><h2 id="detail-title" tabindex="-1">Detail</h2><div id="dialog-content"></div></dialog>
+  <dialog id="saved-dialog" class="dialog" aria-labelledby="saved-title"><button class="close" type="button" data-close-saved aria-label="Zavřít">×</button><p class="eyebrow">Osobní program</p><h2 id="saved-title" tabindex="-1">Můj program</h2><div id="saved-content"></div></dialog>
   <template id="toast-template"><div class="toast" role="status"></div></template>
   <script src="js/data.js"></script>
   <script src="js/app.js"></script>

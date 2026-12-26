@@ -41,6 +41,7 @@ body { margin: 0; background: var(--bg); line-height: 1.55; }
 .lineup-lead { margin-right: 0; margin-left: 0; text-align: left; }
 .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .7rem; margin-top: 1.7rem; }
 .button { display: inline-block; padding: .82rem 1.05rem; border-radius: 0; font: 600 .82rem/1 var(--sans); letter-spacing: .02em; text-decoration: none; cursor: pointer; transition: transform .2s, background .2s, color .2s, border-color .2s; }
+.button[hidden] { display: none; }
 .button:hover { transform: translateY(-1px); }
 .button:disabled { cursor: default; }
 .button:disabled:hover { transform: none; }
@@ -80,13 +81,13 @@ input:focus, select:focus { outline: 2px solid var(--gold); outline-offset: 2px;
 .programme-list { display: grid; gap: .5rem; }
 .event { display: grid; grid-template-columns: 3.7rem 1fr auto; gap: .65rem; align-items: center; padding: 1rem .2rem; border-bottom: 1px solid var(--line); animation: rise .36s both; }
 .time { color: var(--gold); font-size: .75rem; font-variant-numeric: tabular-nums; }
-.event h3, .performer h3 { margin: 0; font-size: .95rem; font-weight: 600; }
+.event h3, .performer h2 { font-family: var(--sans); letter-spacing: normal; line-height: 1.55; margin: 0; font-size: .95rem; font-weight: 600; }
 .event p, .performer p { margin: .2rem 0; color: var(--muted); font-size: .76rem; }
 .event .meta { display: none; color: var(--muted); font-size: .7rem; }
 .event-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .35rem; }
 .mini-button { padding: .48rem .58rem; color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 0; font: 600 .72rem/1 var(--sans); cursor: pointer; transition: border-color .18s, background .18s; }
 .mini-button:hover { border-color: var(--gold); }
-.mini-button.save { color: #161310; background: var(--gold); border-color: var(--gold); }
+.mini-button.save { min-width: 6rem; color: #161310; background: var(--gold); border-color: var(--gold); }
 .mini-button.profile { align-self: flex-start; margin-top: .7rem; color: #12110f; background: var(--ink); border-color: var(--ink); }
 .mini-button span { margin-right: .18rem; font-size: 1.05em; }
 
@@ -113,6 +114,14 @@ input:focus, select:focus { outline: 2px solid var(--gold); outline-offset: 2px;
 .info-grid { display: grid; gap: 2rem; }
 .info h3 { color: var(--gold); font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; }
 .info-actions { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: .85rem; }
+[data-saved-count] { display: inline-block; min-width: calc(2ch + .66rem); text-align: center; font-variant-numeric: tabular-nums; }
+.info-actions { align-items: flex-start; }
+.ticket-types summary::before { content: "▸ "; }
+.ticket-types[open] summary::before { content: "▾ "; }
+@media (max-width: 719px) {
+  .info-actions { display: grid; }
+  .info-actions .button { display: block; width: 100%; text-align: center; }
+}
 .faq { margin-top: 2.5rem; padding-top: 2rem; border-top: 1px solid var(--line); }
 .faq h3 { margin: 0 0 1rem; color: var(--gold); font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; }
 .faq details { margin-bottom: .55rem; padding: .85rem 1rem; background: var(--card); border: 1px solid var(--line); }
@@ -126,6 +135,8 @@ input:focus, select:focus { outline: 2px solid var(--gold); outline-offset: 2px;
 .mobile-nav { position: fixed; right: 0; bottom: 0; left: 0; z-index: 2; display: flex; justify-content: space-around; gap: .2rem; padding: .65rem; background: #12110fee; border-top: 1px solid var(--line); backdrop-filter: blur(12px); }
 .mobile-nav a { padding: .4rem; color: var(--muted); font-size: .75rem; text-decoration: none; }
 .dialog { width: min(92vw, 620px); padding: 1.5rem; color: var(--ink); background: var(--card); border: 1px solid var(--line); box-shadow: 0 24px 70px #0008; }
+html:has(dialog[open]) { overflow: hidden; }
+.dialog { overflow-y: auto; overscroll-behavior: contain; }
 .dialog::backdrop { background: #05040388; backdrop-filter: blur(4px); }
 .close { float: right; color: var(--ink); background: none; border: 0; font-size: 2rem; line-height: 1; cursor: pointer; }
 .dialog h2 { margin: 1.2rem 0; font-family: var(--serif); font-size: 2rem; font-weight: 500; line-height: .95; }
