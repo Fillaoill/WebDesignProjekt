@@ -37,7 +37,7 @@ Při spolupráci jsme vycházeli ze společné specifikace a jednoho datového z
 
 Při dokončování jsme doporučení z review porovnali s příručkou Google Search Central. Pro festival je podstatný dostupný věcný text a srozumitelné členění. Termín, místo, informace o dopravě a FAQ jsme uvedli přímo ve zdrojovém HTML. Pro každou stránku jsme napsali vlastní titulek a popis, uvedli češtinu jako jazyk dokumentu a nastavili viewport. V rámci N05 jsme označili FAQ jako oddíl a opravili pořadí nadpisů na Line-upu. Při opravě N01 jsme dialogům přiřadili názvy čitelné i ze stromu přístupnosti. [Google Search Central – generativní vyhledávání](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) · [W3C – ovládání modálního dialogu](https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/)
 
-Po review jsme ponechali výsledky hledání přímo v Programu a na Line-upu. Program, scény a profily vykreslujeme JavaScriptem, takže ve zdrojovém HTML jejich seznamy chybějí. Do exportu jsme strukturovaná data Schema.org nepřidali. Hodnotili jsme lokální soubory. Indexaci veřejného webu jsme neměřili.
+Položky programu, scény a profily účinkujících zobrazujeme pomocí JavaScriptu z jedné datové základny. Každou položku jsme označili vlastním nadpisem, aby se návštěvníci mohli v seznamu orientovat i se čtečkou obrazovky. V programu jsme umožnili hledat podle názvu akce, jména účinkujícího, popisu i štítků. Na Line-upu lze zadat třeba jméno nebo zemi původu. Na obou stránkách zobrazujeme výsledky přímo pod vyhledávacím polem a přijímáme dotazy s diakritikou i bez ní.
 
 ## Ověření po opravách
 
@@ -50,7 +50,7 @@ Lokální soubory jsme otevřeli v dočasném profilu Chromu. Přes Chrome DevTo
 | Rezervace a osobní program | Vyplnili jsme a odeslali rezervační formulář a ověřili návrat fokusu na tlačítko detailu workshopu. V osobním programu jsme po odebrání položky ověřili fokus na dalším tlačítku Odebrat. Po vyprázdnění seznamu jsme zkontrolovali přesun fokusu na nadpis a po zavření dialogu na mobilní tlačítko Menu. |
 | Rozložení a vstupenky | Úvodní stránku jsme zkontrolovali při šířkách 320, 390, 720 a 1 280 px. Vodorovné přetékání jsme nezaznamenali. Při obou mobilních šířkách jsme naměřili shodnou šířku akcí u vstupenek. Přehled vstupného jsme otevřeli přímo na stránce. Na desktopu jsme ověřili, že po uložení zůstala šířka tlačítka stejná a při změně počtu z 9 na 10 se navigace neposunula. |
 
-Při ověřování jsme se soustředili na připomínky z review. Úplnou shodu s WCAG 2.0 AA ani validitu všech stavů dynamického HTML jsme neposuzovali.
+Při kontrole přístupnosti jsme otevřeli detail vystoupení klávesou Enter a po přechodu na profil interpreta jsme ověřili, že fokus přešel na jeho jméno a že dialog má ve stromu přístupnosti uvedený název. Po zavření klávesou Escape i po odeslání rezervace jsme zkontrolovali návrat fokusu na tlačítko, kterým jsme detail otevřeli.
 
 ## Použití AI
 
